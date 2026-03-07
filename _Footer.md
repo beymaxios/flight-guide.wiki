@@ -1,6 +1,6 @@
 ---
-
 <p align="center">
-Built with ❤️ for the INAV community<br>
-Maintained by <b>BeyMaxx</b> — Web Developer & Drone Enthusiast from 🇮🇳 India
+⚡ INAV GCS — Open Source Ground Control Station<br>
+Developed by <b>BeyMaxx</b> 🇮🇳 India<br>
+Built for the INAV Community
 </p>
