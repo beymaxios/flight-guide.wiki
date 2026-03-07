@@ -371,17 +371,27 @@ Ensure internet connectivity for map tiles.
 ---
 ## Screenshots
 
+
+### Device Connection
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/beymaxios/INAV-CrossDevice-gcs/main/screenshots/connect_desktop.png" width="900">
+</p>
+
+
+### Live Telemetry
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/beymaxios/INAV-CrossDevice-gcs/main/screenshots/Telemtry_desktop.png" width="900">
+</p>
+
+
 ### Mission Planning
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/beymaxios/INAV-CrossDevice-gcs/main/screenshots/create_mission_desktop.png" width="900">
 </p>
 
-### Live Telemetry
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/beymaxios/INAV-CrossDevice-gcs/main/screenshots/telemetry_desktop.png" width="900">
-</p>
 
 ### Mission Fetch From Flight Controller
 
@@ -393,10 +403,4 @@ Ensure internet connectivity for map tiles.
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/beymaxios/INAV-CrossDevice-gcs/main/screenshots/gpsoverlap_desktop.png" width="900">
-</p>
-
-### Device Connection
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/beymaxios/INAV-CrossDevice-gcs/main/screenshots/connect_desktop.png" width="900">
 </p>
