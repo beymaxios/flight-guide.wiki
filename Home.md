@@ -375,7 +375,7 @@ Ensure internet connectivity for map tiles.
 ### Device Connection
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/beymaxios/INAV-CrossDevice-gcs/main/screenshots/connect_desktop.png" width="900">
+<img src="https://raw.githubusercontent.com/beymaxios/INAV-CrossDevice-gcs/main/screenshots/desktp_connect_serial.png" width="900">
 </p>
 
 
