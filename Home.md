@@ -369,25 +369,34 @@ Check UART wiring and LoRa module configuration.
 Ensure internet connectivity for map tiles.
 
 ---
+## Screenshots
 
-# Screenshots
+### Mission Planning
 
-## Mission Planning
+<p align="center">
+<img src="https://raw.githubusercontent.com/beymaxios/INAV-CrossDevice-gcs/main/screenshots/create_mission_desktop.png" width="900">
+</p>
 
-![Mission Planning](screenshots/create_mission_desktop.png)
+### Live Telemetry
 
-## Live Telemetry
+<p align="center">
+<img src="https://raw.githubusercontent.com/beymaxios/INAV-CrossDevice-gcs/main/screenshots/telemetry_desktop.png" width="900">
+</p>
 
-![Telemetry](screenshots/Telemtry_desktop.png)
+### Mission Fetch From Flight Controller
 
-## Mission Fetch
+<p align="center">
+<img src="https://raw.githubusercontent.com/beymaxios/INAV-CrossDevice-gcs/main/screenshots/mission_fetch_FC.png" width="900">
+</p>
 
-![Mission Fetch](screenshots/mission_fetch_FC.png)
+### GPS Position Tracking
 
-## GPS Position Tracking
+<p align="center">
+<img src="https://raw.githubusercontent.com/beymaxios/INAV-CrossDevice-gcs/main/screenshots/gpsoverlap_desktop.png" width="900">
+</p>
 
-![GPS](screenshots/gpsoverlap_desktop.png)
+### Device Connection
 
-## Device Connection
-
-![Connection](screenshots/connect_desktop.png)
+<p align="center">
+<img src="https://raw.githubusercontent.com/beymaxios/INAV-CrossDevice-gcs/main/screenshots/connect_desktop.png" width="900">
+</p>
