@@ -402,4 +402,4 @@ https://github.com/iNavFlight/inav
 
 MSP Protocol Documentation
 
-https://github.com/iNavFlight/inav/blob/master/docs/MSP.md
+https://github.com/iNavFlight/inav/blob/master/src/main/msp/msp_protocol.h
